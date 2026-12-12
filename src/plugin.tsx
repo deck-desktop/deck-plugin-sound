@@ -141,7 +141,7 @@ function Section({ title, list, icon, peak }: { title: string; list: AudioDevice
         <ChevronDown size={13} className="shrink-0 text-text-muted transition-transform" style={{ transform: open ? "rotate(180deg)" : undefined }} />
       </button>
       {open && (
-        <div role="listbox" className="absolute inset-x-0 top-full z-20 mt-1 flex flex-col gap-px rounded-[10px] border border-subtle bg-card p-1 shadow-2xl animate-[menu-in_110ms_ease-out]">
+        <div role="listbox" className="absolute inset-x-0 top-full z-20 mt-1 flex flex-col gap-px rounded-[8px] border border-subtle bg-card p-1 shadow-2xl animate-[menu-in_110ms_ease-out]">
           {choices.map((x) => (
             <button key={x.id} role="option" aria-selected={x.default} onClick={() => { setOpen(false); if (!x.default) void makeDefault(x); }}
               className="flex h-[30px] items-center gap-2 rounded-[6px] px-2 text-left text-[12.5px] transition-colors hover:bg-white/5"
