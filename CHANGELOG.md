@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026-12-12)
+
+- Squarer corners on its menus, dialogs and cards, matching Deck 1.24.0.
+
 ## 1.1.0 (2026-11-01)
 
 - Runs on Linux: output and input devices, their volumes and each app's level, through
